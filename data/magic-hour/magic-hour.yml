@@ -1,0 +1,13 @@
+name: "Magic Hour"
+description: "Browser-based AI image generation, image editing, and video creation platform for creators and teams, offering an AI image generator, AI image editor, and REST API/SDKs for automated creative workflows."
+source_url: "https://magichour.ai/products/ai-image-generator"
+category: "Graphic & Brand Design"
+tags:
+  - "ai-powered"
+  - "api"
+  - "free-plan"
+  - "freemium"
+  - "graphic-design"
+icon_url: "https://icons.duckduckgo.com/ip3/magichour.ai.ico"
+markdown: "## Pricing\n\nFreemium. Free tier available without a credit card; Creator plans start at $19/month ($12/month billed yearly at $144/year), Pro at $39/month ($25/month billed yearly), and Business at $99/month ($66/month billed yearly).\n\n## Links\n\n- Website: <https://magichour.ai/products/ai-image-generator>\n- AI Image Editor: <https://magichour.ai/products/ai-image-editor>\n- API Docs: <https://docs.magichour.ai/>\n- Pricing: <https://magichour.ai/pricing>\n"
+updated_at: "2026-12-17 04:37"
