@@ -1,0 +1,11 @@
+name: "Kite (kite.new)"
+description: "An agent-first design tool where people and AI agents share one canvas. Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw editable layers in the same file the team edits."
+source_url: "https://kite.new/"
+category: "UI Generation"
+tags:
+  - "ai-powered"
+  - "free-plan"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/kite.new.ico"
+markdown: "## Pricing\n\nFreemium, with no AI credits: agents run on the user's own Claude, ChatGPT or Cursor plan. Free plan: unlimited editors and viewers, 1 workspace with 3 files, up to 3 pages a file and 100 agent actions a week. Pro $16 per editor a month billed yearly ($20 monthly), with unlimited files and agent actions.\n\n## Links\n\n- Website: <https://kite.new/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-12-20 17:00"
