@@ -1,0 +1,12 @@
+name: "Beautyface"
+description: "Beautyface is an AI photo editor and photoshoot generator. You upload a photo and describe the change to make - retouch skin, swap outfits, relight, or replace the background - and it produces edited photos and AI portraits. A library of photoshoot themes sets lighting and camera setup for each style, and image-to-prompt turns a picture into an editable prompt."
+source_url: "https://beautyface.app/"
+category: "Graphic & Brand Design"
+tags:
+  - "ai-powered"
+  - "image-generation"
+  - "free-plan"
+  - "graphic-design"
+icon_url: "https://beautyface.app/icon-512.png"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://beautyface.app/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-12-26 17:50"
